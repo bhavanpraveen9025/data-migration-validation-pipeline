@@ -1,0 +1,5 @@
+customer_id,full_name,email,account_balance
+101,Alice Smith,alice@example.com,1500.5
+102,Bob Jones,bob@example.com,2350.0
+103,Charlie Brown,charlie@example.com,450.75
+104,,,8900.2
